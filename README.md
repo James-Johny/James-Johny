@@ -6,11 +6,6 @@ Estudante de Ciência da Computação e apaixonado por tecnologia
 ![Metrics](./github-metrics.svg)
 
 ![Followers](https://img.shields.io/github/followers/James-Johny?style=social)
-![Stars](https://img.shields.io/github/stars/James-Johny/yavos?color=yellow&style=for-the-badge)
-![Forks](https://img.shields.io/github/forks/James-Johny/yavos?color=blue&style=for-the-badge)
-![Issues](https://img.shields.io/github/issues/James-Johny/yavos?style=flat-square)
-![Last commit](https://img.shields.io/github/last-commit/James-Johny/yavos?color=green)
-![Repo size](https://img.shields.io/github/repo-size/James-Johny/yavos?style=plastic)
 
 ---
 
